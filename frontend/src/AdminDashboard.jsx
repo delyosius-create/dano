@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { Users, MessageCircle, Phone, TrendingUp, Flag, CheckCircle, XCircle, Eye, ArrowLeft, RefreshCw, Globe, Clock, AlertTriangle } from 'lucide-react';
+import { Users, MessageCircle, Phone, TrendingUp, Flag, CheckCircle, Eye, ArrowLeft, RefreshCw, Globe, Clock, AlertTriangle } from 'lucide-react';
 
 const API_BASE_URL = 'https://nu-unsquashable-joette.ngrok-free.dev/api';
 
