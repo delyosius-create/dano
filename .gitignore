@@ -1,0 +1,8 @@
+.vercel
+backend/.env
+backend/unscripted.db
+backend/unscripted.db.backup
+backend/server.log
+backend/node_modules/
+frontend/node_modules/
+frontend/build/
